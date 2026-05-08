@@ -1,5 +1,6 @@
 #include <iostream>
 #include <array>
+#include <algorithm>
 
 void printArray(std::array<int, 10> my_array) {
     for (int i = 0; i < 10; i++) {
